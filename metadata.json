@@ -1,0 +1,6 @@
+{
+  "name": "StrataFlux",
+  "description": "Enterprise big data management, real-time event streaming, predictive modeling, custom Python analytics, 3D cluster topology, and Gemini AI reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
